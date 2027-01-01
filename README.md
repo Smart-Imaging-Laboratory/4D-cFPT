@@ -102,6 +102,16 @@ Volumetric imaging typically assembles a volume from sequential measurements, an
 The reconstruction code and the experimental datasets are available on Zenodo; a DOI will be provided upon acceptance. 
 
 ## Citation
-Qianhao Zhao, Zhixuan Hong, Zhongtian Zheng, Qiong Ma, Zikun Ma, Zhenyu Dong, Nadia Upah, Daniel Gage, Ruihai Wang, Bin Feng, Maria G. Gervasi, Qian Wu, Mary Lipton, Christopher Anderton, Arunima Bhattacharjee, David Brady, Changhuei Yang, and Guoan Zheng, "4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates", arXiv preprint arXiv:2612.30860.
+Qianhao Zhao, Zhixuan Hong, Zhongtian Zheng, Qiong Ma, Zikun Ma, Zhenyu Dong, Nadia Upah, Daniel Gage, Ruihai Wang, Bin Feng, Maria G. Gervasi, Qian Wu, Mary Lipton, Christopher Anderton, Arunima Bhattacharjee, David Brady, Changhuei Yang, and Guoan Zheng, "4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates", arXiv preprint [arXiv:2612.30860](https://arxiv.org/abs/2612.30860) (2026). https://doi.org/10.48550/arXiv.2612.30860
+
+```bibtex
+@article{zhao2026cfpt,
+  title   = {4D cine Fourier ptycho-tomography recovers gigavoxel volumes at camera framerates},
+  author  = {Zhao, Qianhao and Hong, Zhixuan and Zheng, Zhongtian and Ma, Qiong and Ma, Zikun and Dong, Zhenyu and Upah, Nadia and Gage, Daniel and Wang, Ruihai and Feng, Bin and Gervasi, Maria G. and Wu, Qian and Lipton, Mary and Anderton, Christopher and Bhattacharjee, Arunima and Brady, David and Yang, Changhuei and Zheng, Guoan},
+  journal = {arXiv preprint arXiv:2612.30860},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.30860}
+}
+```
 
 The figures and videos on this page are from the manuscript and are © the authors.
