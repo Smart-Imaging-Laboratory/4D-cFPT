@@ -13,7 +13,7 @@ Qianhao Zhao<sup>1,†</sup>, Zhixuan Hong<sup>1,†,\*</sup>, Zhongtian Zheng<s
 <sup>7</sup>Wyant College of Optical Sciences, University of Arizona, Tucson, AZ 85721, USA  
 <sup>†</sup>These authors contributed equally to this work. <sup>\*</sup>Corresponding authors.
 
-https://github.com/user-attachments/assets/df169cdd-564b-42db-a060-94f62ca929fa
+https://github.com/user-attachments/assets/f8a48d49-4ada-4d03-a2d9-1a4e6b2c2203
 
 ## Abstract
 
